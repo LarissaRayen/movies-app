@@ -1,50 +1,116 @@
-# Welcome to your Expo app 👋
+# 🎬 Movies App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A full‑stack **Movies App** that lets users discover, search, and explore trending movies with a clean and modern UI. Built with a **React Native** frontend, **Node.js** backend, and **Appwrite** as the database, this app focuses on performance, usability, and an enjoyable browsing experience.
 
-## Get started
+---
 
-1. Install dependencies
+## ✨ Features
 
-   ```bash
-   npm install
-   ```
+* 🔍 **Search Movies** – Instantly search for movies by title
+* 🔥 **Top Searches of the Week** – View the most searched movies trending this week
+* 🎨 **Modern & Clean UI** – Smooth and visually appealing React Native interface
+* ⚡ **Fast & Responsive** – Optimized API calls and efficient state handling
+* 🌐 **Full‑Stack Architecture** – Frontend + Backend + Cloud Database
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🛠 Tech Stack
 
-In the output, you'll find options to open the app in a
+### Frontend
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+* **React Native (Expo)**
+* **NativeWind** for styling
+* **Axios** for API requests
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Backend
 
-## Get a fresh project
+* **Node.js**
+* **Express.js**
+* RESTful API architecture
 
-When you're ready, run:
+### Database & Services
+
+* **Appwrite** – Database, collections, and backend services
+
+---
+
+## 📱 Screens & UI
+
+* Home screen with trending & top searched movies
+* Search screen with real‑time results
+* Movie cards with clean layouts and smooth interactions
+* Responsive design for multiple screen sizes
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+* Node.js installed
+* Expo CLI installed
+* Appwrite instance (local or cloud)
+
+---
+
+### App Setup
 
 ```bash
-npm run reset-project
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+### Environment Variables
 
-To learn more about developing your project with Expo, look at the following resources:
+Create a `.env` file for backend configuration:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```env
+PORT=8000
+APPWRITE_ENDPOINT=your_appwrite_endpoint
+APPWRITE_PROJECT_ID=your_project_id
+APPWRITE_API_KEY=your_api_key
+```
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 🧠 Architecture Overview
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+* React Native app communicates with the Node.js backend
+* Backend handles movie search logic and weekly trending calculations
+* Appwrite stores movie search data and analytics
+* Clean separation of concerns for scalability and maintainability
+
+---
+
+## 📈 Future Improvements
+
+* ⭐ User authentication
+* ❤️ Favorite & watchlist feature
+* 🎞 Movie details page with trailers
+* 📊 Advanced analytics for trending movies
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to fork the repository and submit a pull request.
+
+---
+
+## 📄 License
+
+This project is for educational and personal use.
+
+---
+
+## 👩‍💻 Author
+
+**Larissa Rayen**
+Software Engineering Undergraduate
+Passionate about building clean, impactful, and user‑friendly applications 🚀
+
+---
+
+If you like this project, don’t forget to ⭐ the repository!
